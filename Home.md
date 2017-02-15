@@ -1,5 +1,7 @@
 # Welcome to the sample_maven_web_app wiki!
 
+## Sample Maven Web Application  
+**[Heroku Deployment Link](https://glacial-anchorage-84282.herokuapp.com/tcss360/users)**
 
 **User Service Endpoints:**
 
